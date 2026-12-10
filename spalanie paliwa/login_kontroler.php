@@ -35,7 +35,7 @@ function zaloguj(array $dane): string
     if ($u === null || $u["haslo"] !== $dane["haslo"]) {
         return "Nieprawidłowy login lub hasło.";
     }
-    session_regenerate_id(true); // ochrona przed session fixation
+    session_regenerate_id(true); 
     $_SESSION["zalogowany"] = true;
     $_SESSION["login"] = $dane["login"];
     $_SESSION["imie"]  = $u["imie"];
