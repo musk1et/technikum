@@ -3,7 +3,7 @@ require "sprawdz.php";
 
 const APP_NAME = "Spalanie Paliwa";
 
-// Pracownik może liczyć tylko trasy do tego limitu, dłuższe – tylko menedżer
+
 const LIMIT_KM_PRACOWNIK = 1000;
 
 
