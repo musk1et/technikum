@@ -1,0 +1,2 @@
+# technikum
+5TI
